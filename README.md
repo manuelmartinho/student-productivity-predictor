@@ -56,7 +56,7 @@ The main findings reported in both the final notebook and the technical report a
 - **Feature selection:** The feature set was reduced from 19 to 11 attributes (approximately 42%), while maintaining a similar R² for Linear Regression.
 - **Clustering:** K-Means identified three student profiles: Focused and Balanced, Disengaged, and Overloaded.
 
-For the full model comparisons, evaluation metrics, visualizations and methodological discussion, see the [Jupyter notebook](student_productivity.ipynb) and the [technical report](reports/technical_report.pdf).
+For the full model comparisons, evaluation metrics, visualizations and methodological discussion, see the [Jupyter notebook](student_productivity.ipynb) and the [technical report](Reports/technical_report.pdf).
 
 ## Technologies
 
